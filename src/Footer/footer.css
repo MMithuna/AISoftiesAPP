@@ -12,6 +12,7 @@
     .right-pane{
         position: relative;
         left:80%;
+    background-color: tomato;
       
     }
 }
